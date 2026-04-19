@@ -1,133 +1,218 @@
-*{
-    margin: 0px;
-    padding: 0px;
-}
+/* ========================================
+   Foker Portfolio - Custom Styles
+   ======================================== */
 
-.intro{
-
-    background-image: url(images/slider-01.jpg);
-    width: 100%;
-    height: 100vh;
-    background-size: cover;
-    background-repeat: no-repeat;
-}
-
-.Nav .Nav-icon{
-    width: 100%;
-    /* background-color:rgb(153, 0, 255); */
-    /* position: fixed; */
-    top: 0px;
-    left: 0px;
-    float: right;
-}
-.Nav .Nav-icon ul{
-    list-style-type: none;
-    margin: 0;
+/* Base Styles */
+body {
     padding: 0;
-    overflow: hidden;
-  /* background-color: rgb(87, 28, 28); */
+    margin: 0;
+    box-sizing: border-box;
+}
 
+/* Color Variables */
+:root {
+    --primary-color: #ff305b;
+    --text-white: #fff;
+    --border-gray: gray;
 }
-.Nav .Nav-icon ul li{
-    float:right;
+
+/* Primary Color Class */
+.main-color {
+    color: var(--primary-color) !important;
 }
- .Nav .Nav-icon ul li a {
+
+/* Navigation Styles */
+.nav-link a {
+    color: var(--text-white) !important;
+}
+
+.navbar a {
+    transition: all 0.3s ease;
+    color: var(--text-white);
     display: block;
-    color: white;
-    text-align: center;
-    float: right;
-    padding: 14px 16px;
-    text-decoration: none;}
+}
 
-.Nav-icon .fokir a{
-    color: #ff305b;
+.navbar a:hover {
+    color: var(--primary-color) !important;
     display: block;
-    font-size: 24px;
-    font-weight: 800;
-    padding: 18px 50px;
-    margin: auto;
 }
 
-.clear-fix{
-    clear: both;
-} 
-.contan{
-    /* background-color: blue; */
-    text-align: center;
-    margin: auto;
-    padding-top: 200px;
-    font-size: 30px;
-    font-weight: 300;
-    color: #fff;
+/* Home/Hero Section */
+.Home {
+    height: 100vh;
+    background-image: url(../images/slider-01.jpg);
+    background-position: center center;
+    background-size: cover;
+    position: relative;
+    background-color: #333;
 }
-.contan h1{
+
+.overlay-bg::before {
+    background: rgba(0, 0, 0, 0.8) none repeat scroll 0 0;
+    content: "";
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+
+.d-table {
+    display: table;
+    height: 100%;
+    width: 100%;
+}
+
+.slider-text {
+    color: #ffffff;
+    display: table-cell;
+    position: relative;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.slider-text h1 {
     font-size: 70px;
-    font-weight: 800;
-    color: #ff305B;
+    font-weight: bold;
 }
-.hello{
-    padding-top: 50px;
-    width: 70%;
-    height: 80%;
+
+/* About Section */
+.about {
+    width: 80%;
     margin: auto;
-    display: flex;
+    margin-top: 100px;
 }
-.picture{
-    width: 30%;
-    height: 70%;
+
+.about-img {
+    width: 50%;
+    margin: 0 100px;
     position: relative;
 }
-.picture .caption{
-    background-color:#555555;
+
+.brdr {
+    width: 350px;
+    height: 450px;
+    border: 10px solid #555555;
+    border-radius: 5px;
+}
+
+.img-layer {
     position: absolute;
-    top: 100%;
-    left: 0px;
+    top: 5%;
+    left: 5%;
+    overflow: hidden;
+}
+
+.img-layer img {
+    border-radius: 5px;
+}
+
+.layer {
+    background-color: rgba(0, 0, 0, 0.5);
     width: 100%;
     height: 100%;
-    opacity: 0;
-    transition: top opacity 3s;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    transition: all 1s;
+}
 
+.img-layer:hover .layer {
+    top: 0;
 }
-.hello .picture img{
-    border-radius: 5px;
-    width: 100%;
 
+i:hover {
+    color: var(--primary-color);
 }
-.picture:hover .caption{
-    opacity: .7;
-    top: 0%;
+
+.text-item {
+    width: 80%;
+    margin-left: 110px;
+    border-bottom: var(--border-gray) 2px dashed;
 }
-.Our-Portfolio {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content:space-around;
-    align-items: center;
-    align-content: space-between;
-    width: 90%;
-    
+
+.border-H {
+    border-left: var(--primary-color) 5px solid;
+    height: 30px;
+    margin: 10px;
+}
+
+.about-info {
+    margin-left: 150px;
+}
+
+.btn {
+    margin-top: auto;
+    color: var(--text-white);
+    background-color: var(--primary-color);
+    height: 50%;
+}
+
+.btn:hover {
+    color: var(--text-white);
+    background-color: red;
+}
+
+.btn i:hover {
+    color: var(--text-white);
+}
+
+/* Services Section */
+.our-Services {
+    margin-top: 100px;
+}
+
+.dec-text {
+    width: 100px;
+    height: 1.5px;
+    background-color: var(--primary-color);
     margin: auto;
-
-}
-.some-photo {
-    width: 30%;
-}
-.some-photo img{
-    width: 100%;
 }
 
-/*navbar*/
+.dec-text2 {
+    width: 200px;
+    height: 1.5px;
+    background-color: var(--primary-color);
+    margin: auto;
+}
 
-.container{width:80%;
-           margin: auto;}
+.item-services:hover {
+    height: 80%;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    transform: scale(1.1);
+}
 
-.navbar .container{display: flex;
-        padding:20px 0px; 
-       justify-content: space-between;}
+.item-services i:hover {
+    transform: scale(1.1);
+}
 
-.logo{width:30%}       
-.links{width:70%}
+/* Portfolio Section */
+.ourPortfolio {
+    margin-top: 100px;
+}
 
-.links ul{display: flex;
-justify-content: space-between;}
-li{list-style-type: none;}
-a{text-decoration: none;}
+.All {
+    transition: all 1s;
+}
+
+.All img:hover {
+    background-color: rgba(0, 0, 0, 0.16);
+}
+
+.countIcon {
+    margin-top: 100px;
+    margin-left: auto;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* Testimonials Section */
+.ClientsFeedback {
+    margin-top: 100px;
+}
+
+.itemFeed {
+    padding: 50px;
+    border: 1px solid var(--border-gray);
+    background-color: rgba(0, 0, 0, 0.2);
+}
